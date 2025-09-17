@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Typography & small helper styles */
+.text-gold { color: theme('colors.mai-gold'); }
+.bg-off { background-color: theme('colors.mai-off'); }
